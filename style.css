@@ -23,6 +23,26 @@
 color: #4058FF;
 background-color: #408CFF1A;
 border: none;
-padding: 10px;
+padding: 10px 20px;
 border-radius: 20px;
+}
+
+.mm5{
+    display: flex;
+    justify-content: space-between;
+}
+.mm6{
+    font-family: sans-serif;
+    margin-bottom: 20px;
+}
+.mm7{
+    color: #121722B2;
+    margin-bottom: 20px;
+}
+.mm8{
+    background-color: #4058FF;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px ;
 }
